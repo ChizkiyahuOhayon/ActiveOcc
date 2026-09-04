@@ -437,5 +437,5 @@ This work builds directly on the open-source releases of
 **Contact.** Zhiwei Liu (corresponding author) — `liuzhiwei_sz42@uzz.edu.cn`
 School of Economics and Management, Zaozhuang University, Zaozhuang, Shandong, China
 
-Zhao Liu — Department of Electrical and Electronic Engineering, University College Dublin,
+Zhao Liu — School of Electrical and Electronic Engineering, University College Dublin,
 Dublin, Ireland
