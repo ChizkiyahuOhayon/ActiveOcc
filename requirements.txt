@@ -1,0 +1,46 @@
+# ActiveOcc - Python dependencies
+# Tested with Python 3.7, CUDA 11.3, 8x NVIDIA A100.
+#
+# PyTorch must be installed first via conda (pip wheels for the CUDA 11.3 build
+# of torch 1.10.1 are not available for all platforms):
+#   conda install pytorch==1.10.1 torchvision==0.11.2 torchaudio==0.10.1 \
+#                 cudatoolkit=11.3 -c pytorch -c conda-forge
+#
+# mmdet3d must be built from source at tag v0.17.1 (see docs/install.md);
+# later versions are NOT compatible with this plugin.
+
+# --- OpenMMLab stack (order matters) ---
+mmcv-full==1.4.0
+mmdet==2.14.0
+mmsegmentation==0.14.1
+
+# --- sparse 3D convolution ---
+spconv-cu113
+
+# --- model / training utilities ---
+timm
+fvcore
+einops
+
+# --- geometry, meshing, visualisation ---
+PyMCubes
+open3d-python
+shapely==1.8.5
+
+# --- numerics ---
+numpy==1.21.6
+numba==0.48.0
+llvmlite==0.31.0
+scipy
+scikit-image
+
+# --- io / misc ---
+pyquaternion
+nuscenes-devkit
+cachetools==5.3.0
+yapf==0.40.1
+tensorboard
+tqdm
+
+# --- build ---
+setuptools==59.5.0

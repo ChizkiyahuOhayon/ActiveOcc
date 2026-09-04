@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the paper below."
+title: "ActiveOcc: Multi-modal 3D Semantic Occupancy Prediction"
+abstract: >-
+  Reference implementation of ActiveOcc, a camera-LiDAR multi-modal model for surround-view
+  3D semantic occupancy prediction on the nuScenes-Occupancy benchmark.
+authors:
+  - family-names: Liu
+    given-names: Zhiwei
+    affiliation: "School of Economics and Management, Zaozhuang University"
+    email: liuzhiwei_sz42@uzz.edu.cn
+license: Apache-2.0
+repository-code: "https://github.com/ChizkiyahuOhayon/ActiveOcc"
+preferred-citation:
+  type: article
+  title: "ActiveOcc: Multi-modal 3D semantic occupancy"
+  authors:
+    - family-names: Liu
+      given-names: Zhiwei
+  journal: "PeerJ Computer Science"
+  year: 2026
