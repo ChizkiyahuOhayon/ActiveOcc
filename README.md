@@ -377,7 +377,7 @@ If you use this code, please cite the manuscript:
 ```bibtex
 @article{liu2026activeocc,
   title   = {ActiveOcc: Multi-modal 3D semantic occupancy},
-  author  = {Liu, Zhiwei},
+  author  = {Liu, Zhao and Liu, Zhiwei},
   journal = {PeerJ Computer Science},
   year    = {2026}
 }
@@ -434,5 +434,8 @@ This work builds directly on the open-source releases of
 [BEVFusion](https://github.com/mit-han-lab/bevfusion), and
 [mmdetection3d](https://github.com/open-mmlab/mmdetection3d). We thank their authors.
 
-**Contact.** Zhiwei Liu — `liuzhiwei_sz42@uzz.edu.cn`
+**Contact.** Zhiwei Liu (corresponding author) — `liuzhiwei_sz42@uzz.edu.cn`
 School of Economics and Management, Zaozhuang University, Zaozhuang, Shandong, China
+
+Zhao Liu — Department of Electrical and Electronic Engineering, University College Dublin,
+Dublin, Ireland

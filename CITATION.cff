@@ -6,6 +6,9 @@ abstract: >-
   3D semantic occupancy prediction on the nuScenes-Occupancy benchmark.
 authors:
   - family-names: Liu
+    given-names: Zhao
+    affiliation: "Department of Electrical and Electronic Engineering, University College Dublin"
+  - family-names: Liu
     given-names: Zhiwei
     affiliation: "School of Economics and Management, Zaozhuang University"
     email: liuzhiwei_sz42@uzz.edu.cn
@@ -15,6 +18,8 @@ preferred-citation:
   type: article
   title: "ActiveOcc: Multi-modal 3D semantic occupancy"
   authors:
+    - family-names: Liu
+      given-names: Zhao
     - family-names: Liu
       given-names: Zhiwei
   journal: "PeerJ Computer Science"

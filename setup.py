@@ -47,7 +47,7 @@ if __name__ == '__main__':
         version='0.0',
         description=("ActiveOcc: multi-modal camera-LiDAR 3D semantic occupancy prediction. "
                      "Built on the OpenOccupancy codebase (Wang et al., ICCV 2023)."),
-        author='Zhiwei Liu',
+        author='Zhao Liu, Zhiwei Liu',
         author_email='liuzhiwei_sz42@uzz.edu.cn',
         url='https://github.com/ChizkiyahuOhayon/ActiveOcc',
         keywords='Occupancy Perception',
