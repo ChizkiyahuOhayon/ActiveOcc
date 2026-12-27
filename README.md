@@ -30,7 +30,7 @@ A note on the name. *Active* refers to the input-dependent allocation of fine-st
 
 ## Requirements
 
-The reported experiments ran on 8 × NVIDIA A100 (80 GB). Training the main configuration takes about three days. Evaluation on the 6,019-frame validation split needs one GPU with at least 24 GB of memory.
+The reported experiments ran on 8 × NVIDIA GeForce RTX 3090 (24 GB). Evaluation on the 6,019-frame validation split needs one GPU with at least 24 GB of memory.
 
 | Package | Version |
 | --- | --- |

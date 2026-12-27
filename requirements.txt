@@ -1,5 +1,5 @@
 # ActiveOcc - Python dependencies
-# Tested with Python 3.7, CUDA 11.3, 8x NVIDIA A100.
+# Tested with Python 3.7, CUDA 11.3, 8x NVIDIA GeForce RTX 3090.
 #
 # PyTorch must be installed first via conda (pip wheels for the CUDA 11.3 build
 # of torch 1.10.1 are not available for all platforms):
